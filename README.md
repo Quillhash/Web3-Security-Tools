@@ -72,6 +72,7 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [3D VR blockchain visualization](https://ethresear.ch/t/open-source-3d-and-vr-blockchain-visualizations/3297/2)
 - [eigenphi.io](https://eigenphi.io/)
 - [nansen.ai](https://nansen.ai)
+- [Fenrir](https://www.usefenrir.com/)
 - [**Officer CIA’s Investigation tools list**](https://github.com/OffcierCia/On-Chain-Investigations-Tools-List)
 
 
