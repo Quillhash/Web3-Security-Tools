@@ -117,7 +117,6 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [Solidity Metrics](https://marketplace.visualstudio.com/items?itemName=tintinweb.solidity-metrics)
 - [EthOver](https://marketplace.visualstudio.com/items?itemName=tintinweb.vscode-ethover)
 - [GraphViz Interactive Preview](https://marketplace.visualstudio.com/items?itemName=tintinweb.graphviz-interactive-preview)
-- [Mythx VSC](https://marketplace.visualstudio.com/items?itemName=MythX.mythxvsc)
 - [Remix VSC](https://marketplace.visualstudio.com/items?itemName=RemixProject.ethereum-remix)
 
 ### Linters and Formatters:
@@ -140,7 +139,6 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 ### Dynamics Analysis & Static Analysis:
 
 - [Slither](https://github.com/crytic/slither)
-- [MythX](https://mythx.io/)
 - [Mythril](https://github.com/ConsenSys/mythril)
 - [Manticore](https://github.com/trailofbits/manticore)
 - [securify2](https://github.com/eth-sri/securify2)
@@ -148,6 +146,11 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [smartcheck](https://github.com/smartdec/smartcheck)
 - [solidityscan.com](https://solidityscan.com/)
 - [Fuzzinglab’s Octopus](https://github.com/FuzzingLabs/octopus)
+
+### AI Auditors:
+
+- [QuillShield](https://shield.quillaudits.com/): AI security auditor from QuillAudits. It runs a full audit of a Solidity codebase with proofs of concept, then checks every pull request on GitHub or GitLab.com against that audit.
+- [QuillShield Security Skills](https://github.com/quillai-network/qs_skills): free, open-source skills that teach AI agents such as Claude and Cursor the QuillShield audit methodology.
 
 ### Auditing Books and Guides:
 
