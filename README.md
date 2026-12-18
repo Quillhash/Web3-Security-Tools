@@ -57,6 +57,7 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [tokensniffer](https://tokensniffer.com/)
 - [rugpulldetector](http://rugpulldetector.com/)
 - [rugdoc honeypot checker](https://rugdoc.io/honeypot/)
+- [Scavenger Security Labs](https://api.leanupjs.org) - Live Solana SPL rug-pull, EVM token/DEX liquidity, EVM bytecode/EIP-3009 hook, and multi-chain wallet risk scanner via x402 (Base USDC) and Streamable HTTP MCP.
 
 ### Txn Visualization Tools
 
