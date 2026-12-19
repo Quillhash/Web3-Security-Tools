@@ -58,6 +58,8 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [rugpulldetector](http://rugpulldetector.com/)
 - [rugdoc honeypot checker](https://rugdoc.io/honeypot/)
 
+- [Lanova AlphaPulse](https://lanovacrypto.com/check/) - Free new-coin safety scanner with PASS / VETOED / NOT CHECKED verdicts
+
 ### Txn Visualization Tools
 
 - [MistTrack](https://misttrack.io/)
