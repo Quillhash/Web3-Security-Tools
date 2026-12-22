@@ -29,6 +29,7 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [btc.com](https://btc.com/)
 - [Bscscan](https://bscscan.com/)
 - [Polygonscan](https://polygonscan.com/)
+- [Nanexplorer](https://nanexplorer.com/) (Nano / XNO)
 - *Universal Explorers*
     1. [Blockchain.com](https://www.blockchain.com/explorer)
     2. [Blockchair.com](https://blockchair.com/)
