@@ -164,6 +164,7 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [Diligence - Smart Contract Best Practices](https://consensys.github.io/smart-contract-best-practices/attacks/)
 - [Blockchain Hacking QuickStart Guide](https://start.blockchainhax.com)
 - [How to Become a Smart Contract Auditor by Cmichel](https://cmichel.io/how-to-become-a-smart-contract-auditor/)
+- [Faultline](https://github.com/faultline-sec/faultline): A free, open-source Solidity security training game for smart-contract auditors, where you find and exploit vulnerabilities in realistic contracts and get scored.
 
 ### RWA Security Tools & Guides:
 
