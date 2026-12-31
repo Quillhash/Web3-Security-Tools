@@ -58,8 +58,10 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [rugpulldetector](http://rugpulldetector.com/)
 - [rugdoc honeypot checker](https://rugdoc.io/honeypot/)
 
-### Txn Visualization Tools
+- [LanovaCrypto](https://lanovacrypto.com/check/) - Free crypto safety API & MCP: token rug checks and 400-coin PASS/VETOED scans for AI agents, no key needed ([developer docs](https://lanovacrypto.com/developers/))
 
+
+### Txn Visualization Tools
 - [MistTrack](https://misttrack.io/)
 - [ethtx.info](https://ethtx.info/)
 - [Front-running explorer](https://zeromev.org/)
