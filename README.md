@@ -183,6 +183,7 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 - [Novus](https://www.usenovus.io)
 - [Web3 Antivirus](https://web3antivirus.io/)
 - [PeckShield Alert](https://chrome.google.com/webstore/detail/peckshieldalert/dakkielolpafjbgnjnakddabmbbkcioe)
+- [BeyondQ](https://beyondq.xyz/)
 
 
 ### Further References:
